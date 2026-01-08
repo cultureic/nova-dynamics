@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  app:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      # - ENCRYPTION_KEY=... (Optional: injected via env if needed)
+    volumes:
+      # Map logs specifically if we want persistence during dev/demo
+      - ./audit_logs.json:/app/audit_logs.json

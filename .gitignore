@@ -1,0 +1,5 @@
+node_modules
+.env
+.DS_Store
+audit_logs.json
+npm-debug.log

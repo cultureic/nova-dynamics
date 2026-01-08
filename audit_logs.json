@@ -1,0 +1,23 @@
+[
+  {
+    "timestamp": "2026-01-08T00:02:20.757Z",
+    "userId": "user1",
+    "originalMessageEncrypted": "f9bcd7666dcc4d3580e638f750dbc1c2:d76d427aa1f397952f4b0b830ccc0e6d480170d73f97e17afec9d8b81aa964f324d09c232a660dab2f66541961c65988ac8ef6bc230294fe31b20585e3e81834",
+    "redactedMessage": "My email is <REDACTED: EMAIL> and SSN is <REDACTED: SSN>",
+    "aiResponse": "Generated Answer from AI"
+  },
+  {
+    "timestamp": "2026-01-08T00:08:31.874Z",
+    "userId": "user123",
+    "originalMessageEncrypted": "92b9d19f31025eec3630ed93d5ffa901:b009184ef6d7131f616bded4961abd9def5e3f1822c91f00dced75230ced4be2",
+    "redactedMessage": "My SSN is <REDACTED: SSN>",
+    "aiResponse": "Generated Answer from AI"
+  },
+  {
+    "timestamp": "2026-01-08T00:10:35.639Z",
+    "userId": "user123",
+    "originalMessageEncrypted": "7530b787b9b16e9ef2d76066a767bcb4:365589c6868d9cff2b30e53dcfa7011dfd2ff7a1f194df679e403b8b09ed4687",
+    "redactedMessage": "My SSN is <REDACTED: SSN>",
+    "aiResponse": "Generated Answer from AI"
+  }
+]
